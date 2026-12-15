@@ -15,7 +15,7 @@ public class Program
         builder.Services.AddControllersWithViews();
 
         // Локализация (frontend): .resx-ресурсы в папке Resources + поддержка культур uk/en/fr
-        builder.Services.AddLocalization(options => options.ResourcesPath = "Resources");
+        builder.Services.AddLocalization();
 
         var app = builder.Build();
 

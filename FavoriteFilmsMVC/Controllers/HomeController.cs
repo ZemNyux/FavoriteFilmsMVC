@@ -1,24 +1,13 @@
-using System.Diagnostics;
-using FavoriteFilmsMVC.Models;
+using Microsoft.AspNetCore.Localization;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.EntityFrameworkCore;
 
 namespace FavoriteFilmsMVC.Controllers;
 
 public class HomeController : Controller
 {
-    private readonly AppDbContext _context;
-    
-
-    public HomeController(AppDbContext context)
+    public IActionResult Index()
     {
-        _context = context;
-    }
-
-    public async Task<IActionResult> Index()
-    {
-        var movies = await _context.Movies.ToListAsync();
-        return View(movies);
+        return View();
     }
 
     public IActionResult Privacy()
@@ -26,9 +15,31 @@ public class HomeController : Controller
         return View();
     }
 
-    [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
-    public IActionResult Error()
+    [HttpGet]
+    public IActionResult SetLanguage(string culture, string? returnUrl = "/")
     {
-        return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
+        var supportedCultures = new[] { "uk", "en", "fr" };
+        if (!supportedCultures.Contains(culture))
+        {
+            culture = "uk";
+        }
+
+        Response.Cookies.Append(
+            CookieRequestCultureProvider.DefaultCookieName,
+            CookieRequestCultureProvider.MakeCookieValue(new RequestCulture(culture)),
+            new CookieOptions
+            {
+                Expires = DateTimeOffset.UtcNow.AddYears(1),
+                IsEssential = true,
+                HttpOnly = false,
+                SameSite = SameSiteMode.Lax
+            });
+
+        if (string.IsNullOrWhiteSpace(returnUrl) || !Url.IsLocalUrl(returnUrl))
+        {
+            return RedirectToAction(nameof(Index));
+        }
+
+        return LocalRedirect(returnUrl);
     }
 }
