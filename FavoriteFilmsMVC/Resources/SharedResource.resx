@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="nav.brand" xml:space="preserve">
+    <value>КіноПошук</value>
+  </data>
+  <data name="nav.home" xml:space="preserve">
+    <value>Головна</value>
+  </data>
+  <data name="nav.privacy" xml:space="preserve">
+    <value>Приватність</value>
+  </data>
+  <data name="nav.language" xml:space="preserve">
+    <value>Мова</value>
+  </data>
+  <data name="home.title" xml:space="preserve">
+    <value>Головна</value>
+  </data>
+  <data name="home.welcome" xml:space="preserve">
+    <value>Ласкаво просимо до каталогу фільмів</value>
+  </data>
+  <data name="home.lead" xml:space="preserve">
+    <value>Керуйте вашою особистою колекцією кіно.</value>
+  </data>
+  <data name="home.goToList" xml:space="preserve">
+    <value>Перейти до списку фільмів</value>
+  </data>
+  <data name="movies.title" xml:space="preserve">
+    <value>Список фільмів</value>
+  </data>
+  <data name="movies.add" xml:space="preserve">
+    <value>+ Додати фільм</value>
+  </data>
+  <data name="movies.director" xml:space="preserve">
+    <value>Режисер</value>
+  </data>
+  <data name="movies.genre" xml:space="preserve">
+    <value>Жанр</value>
+  </data>
+  <data name="movies.noPoster" xml:space="preserve">
+    <value>Немає постера</value>
+  </data>
+  <data name="movies.details" xml:space="preserve">
+    <value>Деталі</value>
+  </data>
+  <data name="movies.edit" xml:space="preserve">
+    <value>Змінити</value>
+  </data>
+  <data name="movies.delete" xml:space="preserve">
+    <value>Видалити</value>
+  </data>
+  <data name="create.title" xml:space="preserve">
+    <value>Додати новий фільм</value>
+  </data>
+  <data name="edit.title" xml:space="preserve">
+    <value>Редагувати фільм</value>
+  </data>
+  <data name="details.title" xml:space="preserve">
+    <value>Деталі фільму</value>
+  </data>
+  <data name="delete.confirm" xml:space="preserve">
+    <value>Ви впевнені, що хочете видалити цей фільм?</value>
+  </data>
+  <data name="common.save" xml:space="preserve">
+    <value>Зберегти</value>
+  </data>
+  <data name="common.back" xml:space="preserve">
+    <value>Назад</value>
+  </data>
+  <data name="common.cancel" xml:space="preserve">
+    <value>Скасувати</value>
+  </data>
+  <data name="field.title" xml:space="preserve">
+    <value>Назва</value>
+  </data>
+  <data name="field.genre" xml:space="preserve">
+    <value>Жанр</value>
+  </data>
+  <data name="field.releaseYear" xml:space="preserve">
+    <value>Рік випуску</value>
+  </data>
+  <data name="field.rating" xml:space="preserve">
+    <value>Рейтинг</value>
+  </data>
+  <data name="field.director" xml:space="preserve">
+    <value>Режисер</value>
+  </data>
+  <data name="field.posterUrl" xml:space="preserve">
+    <value>URL постера</value>
+  </data>
+  <data name="field.description" xml:space="preserve">
+    <value>Опис</value>
+  </data>
+  <data name="field.posterFile" xml:space="preserve">
+    <value>Файл постера</value>
+  </data>
+  <data name="privacy.title" xml:space="preserve">
+    <value>Політика конфіденційності</value>
+  </data>
+  <data name="privacy.text" xml:space="preserve">
+    <value>Використовуйте цю сторінку, щоб деталізувати політику конфіденційності вашого сайту.</value>
+  </data>
+</root>
