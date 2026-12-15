@@ -1,59 +1,59 @@
 @model FavoriteFilmsMVC.Models.Movie
 
-<h2>Додати новий фільм</h2>
+<h2>@Loc["create.title"]</h2>
 
 <form asp-action="Create" method="post" enctype="multipart/form-data" class="styled-form">
     <div asp-validation-summary="ModelOnly" class="alert-summary"></div>
 
     <div class="form-group">
-        <label asp-for="Title"></label>
+        <label asp-for="Title">@Loc["field.title"]</label>
         <input asp-for="Title" class="form-control" />
         <span asp-validation-for="Title" class="validation-message"></span>
     </div>
 
     <div class="form-group">
-        <label asp-for="Genre"></label>
+        <label asp-for="Genre">@Loc["field.genre"]</label>
         <input asp-for="Genre" class="form-control" />
         <span asp-validation-for="Genre" class="validation-message"></span>
     </div>
 
     <div class="form-group">
-        <label asp-for="ReleaseYear"></label>
+        <label asp-for="ReleaseYear">@Loc["field.releaseYear"]</label>
         <input asp-for="ReleaseYear" class="form-control" />
         <span asp-validation-for="ReleaseYear" class="validation-message"></span>
     </div>
 
     <div class="form-group">
-        <label asp-for="Rating"></label>
+        <label asp-for="Rating">@Loc["field.rating"]</label>
         <input asp-for="Rating" class="form-control" />
         <span asp-validation-for="Rating" class="validation-message"></span>
     </div>
     <div class="form-group">
-        <label asp-for="Director"></label>
+        <label asp-for="Director">@Loc["field.director"]</label>
         <input asp-for="Director" class="form-control" />
         <span asp-validation-for="Director" class="validation-message"></span>
     </div>
 
     <div class="form-group">
-        <label asp-for="PosterUrl"></label>
+        <label asp-for="PosterUrl">@Loc["field.posterUrl"]</label>
         <input asp-for="PosterUrl" class="form-control" placeholder="https://..." />
         <span asp-validation-for="PosterUrl" class="validation-message"></span>
     </div>
 
     <div class="form-group">
-        <label asp-for="Description"></label>
+        <label asp-for="Description">@Loc["field.description"]</label>
         <textarea asp-for="Description" class="form-control" rows="3"></textarea>
         <span asp-validation-for="Description" class="validation-message"></span>
     </div>
 
     <div class="form-group">
-        <label asp-for="PosterFile"></label>
+        <label asp-for="PosterFile">@Loc["field.posterFile"]</label>
         <input asp-for="PosterFile" type="file" class="form-control" />
         <span asp-validation-for="PosterFile" class="validation-message"></span>
     </div>
 
-    <button type="submit" class="btn-submit">Зберегти</button>
-    <a asp-action="Index" class="btn btn-secondary">Назад</a>
+    <button type="submit" class="btn-submit">@Loc["common.save"]</button>
+    <a asp-action="Index" class="btn btn-secondary">@Loc["common.back"]</a>
 </form>
 
 @section Scripts {
