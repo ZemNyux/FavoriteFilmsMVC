@@ -14,6 +14,9 @@ public class Program
 
         builder.Services.AddControllersWithViews();
 
+        // Локализация (frontend): .resx-ресурсы в папке Resources + поддержка культур uk/en/fr
+        builder.Services.AddLocalization(options => options.ResourcesPath = "Resources");
+
         var app = builder.Build();
 
         if (!app.Environment.IsDevelopment())
@@ -24,6 +27,15 @@ public class Program
 
         app.UseHttpsRedirection();
         app.UseRouting();
+
+        // RequestLocalization: выбирает культуру запроса из ?culture=&ui-culture= (QueryStringRequestCultureProvider),
+        // сохраняет выбор в cookie (CookieRequestCultureProvider), по умолчанию - украинская
+        var supportedCultures = new[] { "uk", "en", "fr" };
+        var localizationOptions = new RequestLocalizationOptions()
+            .SetDefaultCulture("uk")
+            .AddSupportedCultures(supportedCultures)
+            .AddSupportedUICultures(supportedCultures);
+        app.UseRequestLocalization(localizationOptions);
 
         app.UseAuthorization();
 
@@ -38,8 +50,6 @@ public class Program
             var db = scope.ServiceProvider.GetRequiredService<FavoriteFilmsMVC.Models.AppDbContext>();
             db.Database.EnsureCreated();
         }
-
-        app.Run();
 
         app.Run();
     }
