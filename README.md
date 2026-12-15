@@ -2,10 +2,11 @@
 
 ![C#](https://img.shields.io/badge/C%23-.NET-512BD4?style=flat-square&logo=csharp&logoColor=white)
 ![ASP.NET Core MVC](https://img.shields.io/badge/ASP.NET%20Core-MVC-512BD4?style=flat-square&logo=.net&logoColor=white)
-![EF Core](https://img.shields.io/badge/Entity%20Framework-Core-512BD4?style=flat-square&logo=.net&logoColor=white)
+![EF Core](https://img.shields.io/badge/Entity%20Framework-Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-DB-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![i18n](https://img.shields.io/badge/i18n-uk%20%2F%20en%20%2F%20fr-blue?style=flat-square)
 
-Приложение на **ASP.NET Core MVC**: список ТОП-10 любимых фильмов с полноценным CRUD, хранением в SQL Server через Entity Framework Core и карточками с постерами.
+Приложение на **ASP.NET Core MVC**: список ТОП-10 любимых фильмов с полноценным CRUD, хранением в SQL Server через Entity Framework Core и карточками с постерами. Интерфейс мультиязычный: украинский, английский и французский.
 
 ## Возможности
 
@@ -13,6 +14,7 @@
 - Карточки фильмов с постерами (URL картинки хранится в базе)
 - Миграции EF Core и кастомные атрибуты валидации (`ValidationAttributes`)
 - Работа с реальной базой данных SQL Server (`FavoriteFilmsDb`)
+- **Мультиязычный интерфейс (uk / en / fr)** — frontend-локализация через `IStringLocalizer` + `.resx`
 
 ## Скриншоты
 
@@ -28,6 +30,7 @@
 | ORM | Entity Framework Core |
 | БД | Microsoft SQL Server |
 | Валидация | Data Annotations + кастомные атрибуты |
+| Локализация | IStringLocalizer, .resx, RequestLocalization |
 
 ## Запуск
 
@@ -42,6 +45,26 @@
    dotnet ef database update
    dotnet run
    ```
+
+## Локализация (ДЗ: многоязычный сайт)
+
+Домашнее задание: сделать сайт многоязычным (2–3 языка), достаточно локализации frontend. Реализовано **3 языка: украинский, английский, французский**.
+
+Как это работает:
+
+- **Переключатель языков UA / EN / FR** — в навбаре. Выбор сохраняется в cookie (`CookieRequestCultureProvider`), поэтому держится между перезагрузками страниц.
+- **`Program.cs`**: `AddLocalization(options => options.ResourcesPath = "Resources")` + middleware `RequestLocalization` с поддержкой культур `uk`, `en`, `fr` (по умолчанию — украинская). Порядок провайдеров по умолчанию: query string `?culture=xx&ui-culture=xx` → cookie → заголовок `Accept-Language`.
+- **Ресурсы**: `Resources/SharedResource.cs` (маркерный класс) + три файла переводов — `SharedResource.resx` (украинский, базовый), `SharedResource.en.resx`, `SharedResource.fr.resx`.
+- **Представления**: через `_ViewImports.cshtml` во все views инжектится `IStringLocalizer<SharedResource>` как `Loc`; тексты интерфейса заменены на `@Loc["ключ"]` — заголовки, кнопки, лейблы форм, навигация, футер.
+- `<html lang="">` в `_Layout.cshtml` выставляется динамически из текущей UI-культуры — это важно для доступности (screen readers) и SEO.
+
+Проверить можно и без cookie — просто добавьте к адресу:
+
+```
+/?culture=en&ui-culture=en
+/?culture=fr&ui-culture=fr
+/?culture=uk&ui-culture=uk
+```
 
 ## Заметки из практики
 
