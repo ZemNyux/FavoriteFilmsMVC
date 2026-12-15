@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="nav.brand" xml:space="preserve">
+    <value>KinoSearch</value>
+  </data>
+  <data name="nav.home" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="nav.privacy" xml:space="preserve">
+    <value>Privacy</value>
+  </data>
+  <data name="nav.language" xml:space="preserve">
+    <value>Language</value>
+  </data>
+  <data name="home.title" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="home.welcome" xml:space="preserve">
+    <value>Welcome to the movie catalog</value>
+  </data>
+  <data name="home.lead" xml:space="preserve">
+    <value>Manage your personal movie collection.</value>
+  </data>
+  <data name="home.goToList" xml:space="preserve">
+    <value>Go to movies list</value>
+  </data>
+  <data name="movies.title" xml:space="preserve">
+    <value>Movies list</value>
+  </data>
+  <data name="movies.add" xml:space="preserve">
+    <value>+ Add movie</value>
+  </data>
+  <data name="movies.director" xml:space="preserve">
+    <value>Director</value>
+  </data>
+  <data name="movies.genre" xml:space="preserve">
+    <value>Genre</value>
+  </data>
+  <data name="movies.noPoster" xml:space="preserve">
+    <value>No poster</value>
+  </data>
+  <data name="movies.details" xml:space="preserve">
+    <value>Details</value>
+  </data>
+  <data name="movies.edit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="movies.delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="create.title" xml:space="preserve">
+    <value>Add a new movie</value>
+  </data>
+  <data name="edit.title" xml:space="preserve">
+    <value>Edit movie</value>
+  </data>
+  <data name="details.title" xml:space="preserve">
+    <value>Movie details</value>
+  </data>
+  <data name="delete.confirm" xml:space="preserve">
+    <value>Are you sure you want to delete this movie?</value>
+  </data>
+  <data name="common.save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="common.back" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="common.cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="field.title" xml:space="preserve">
+    <value>Title</value>
+  </data>
+  <data name="field.genre" xml:space="preserve">
+    <value>Genre</value>
+  </data>
+  <data name="field.releaseYear" xml:space="preserve">
+    <value>Release year</value>
+  </data>
+  <data name="field.rating" xml:space="preserve">
+    <value>Rating</value>
+  </data>
+  <data name="field.director" xml:space="preserve">
+    <value>Director</value>
+  </data>
+  <data name="field.posterUrl" xml:space="preserve">
+    <value>Poster URL</value>
+  </data>
+  <data name="field.description" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="field.posterFile" xml:space="preserve">
+    <value>Poster file</value>
+  </data>
+  <data name="privacy.title" xml:space="preserve">
+    <value>Privacy Policy</value>
+  </data>
+  <data name="privacy.text" xml:space="preserve">
+    <value>Use this page to detail your site's privacy policy.</value>
+  </data>
+</root>
